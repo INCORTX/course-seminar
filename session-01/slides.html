@@ -18,10 +18,10 @@
 <style>
 :root{
   /* Seminar in Data Science and Analytics palette: names kept from the CV shell, hues differ from CV gold, SP violet, DA blue and brand teal.
-     gold = raspberry (main), teal = green, violet = slate, coral = orange */
+     gold = green (main), teal = petrol, violet = slate, coral = orange */
   --bg:#ffffff; --ink:#0f1b2d; --body:#2b3645; --muted:#667085; --soft:#f5f7fa; --line:#e4e8ee;
-  --gold:#a31d5d; --gold-soft:#fbe9f1; --coral:#c2570c; --coral-soft:#fdf0e4;
-  --teal:#3f7d20; --teal-soft:#edf6e7; --violet:#566579; --violet-soft:#eef1f5; --navy:#0f1b2d;
+  --gold:#24743a; --gold-soft:#e8f4ea; --coral:#c2570c; --coral-soft:#fdf0e4;
+  --teal:#2c6e8f; --teal-soft:#e8f2f7; --violet:#566579; --violet-soft:#eef1f5; --navy:#0f1b2d;
   --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
   --display:'Space Grotesk','Plus Jakarta Sans',sans-serif;
   --font-th:'Anuphan','Plus Jakarta Sans',sans-serif;
@@ -105,7 +105,7 @@ html.reading .pgno{display:none;}
 .flashback{border:1px solid #d3dae3;border-left:6px solid var(--violet);background:var(--violet-soft);border-radius:12px;padding:.65em .9em;font-size:.72em;line-height:1.45;}
 .flashback::before{content:"Flashback";display:block;font-family:var(--display);font-weight:700;color:var(--violet);letter-spacing:.14em;text-transform:uppercase;font-size:.62em;margin-bottom:.4em;}
 /* key idea: same box shape, gold, label from data-label */
-.keyidea{border:1px solid #efc3d7;border-left:6px solid var(--gold);background:var(--gold-soft);border-radius:12px;padding:.65em .9em;font-size:.72em;line-height:1.45;}
+.keyidea{border:1px solid #bfdfc6;border-left:6px solid var(--gold);background:var(--gold-soft);border-radius:12px;padding:.65em .9em;font-size:.72em;line-height:1.45;}
 .keyidea::before{content:attr(data-label);display:block;font-family:var(--display);font-weight:700;color:var(--gold);letter-spacing:.14em;text-transform:uppercase;font-size:.62em;margin-bottom:.4em;}
 
 /* Colab button */
@@ -140,7 +140,7 @@ html.reading .pgno{display:none;}
 .title-slide .contact a{color:inherit;text-decoration:none;}
 .title-slide .contact a:hover{color:var(--gold);}
 .title-slide .contact span+span::before{content:"";display:inline-block;width:.32em;height:.32em;border-radius:50%;background:#c3cad4;margin:0 .9em 0 -.8em;vertical-align:middle;}
-.title-slide .art{margin:0;padding:34px 34px 22px;border-radius:30px;background-color:var(--gold-soft);background-image:radial-gradient(rgba(163, 29, 93,.16) 1.4px,transparent 1.6px);background-size:22px 22px;}
+.title-slide .art{margin:0;padding:34px 34px 22px;border-radius:30px;background-color:var(--gold-soft);background-image:radial-gradient(rgba(36, 116, 58,.16) 1.4px,transparent 1.6px);background-size:22px 22px;}
 #titleArt{display:block;width:100%;height:auto;border-radius:16px;background:#fff;box-shadow:0 18px 40px -22px rgba(15,27,45,.35),0 0 0 1px var(--line);}
 @media print{#titleArt{box-shadow:0 0 0 1px var(--line);}.title-slide .art{background-image:none;}}
 html.print-pdf #titleArt{box-shadow:0 0 0 1px var(--line);}
@@ -154,7 +154,7 @@ html.reading .title-slide .art{padding:18px 18px 12px;border-radius:20px;}
 .cols.today{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:2em;}
 .reveal .steps{list-style:none;margin:0;padding:0;counter-reset:st;position:relative;}
 /* connector: one segment per item, from this circle's centre to the next — in the li's own em so it stays centred at any size */
-.steps li:not(:last-child)::after{content:"";position:absolute;left:calc(.855em - 1px);top:50%;height:100%;width:2px;background:#e6a9c4;}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:calc(.855em - 1px);top:50%;height:100%;width:2px;background:#9fcdaa;}
 .steps li{counter-increment:st;position:relative;margin:0;padding:.5em 0 .5em 2.7em;font-size:.8em;line-height:1.35;color:var(--ink);}
 .steps li::before{content:counter(st);position:absolute;left:0;top:50%;transform:translateY(-50%);box-sizing:border-box;z-index:1;width:1.9em;height:1.9em;border-radius:50%;background:#fff;border:2px solid var(--gold);color:var(--gold);font-family:var(--display);font-weight:700;font-size:.9em;display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 4px #fff;}
 .goals{display:grid;gap:.5em;}
@@ -525,7 +525,7 @@ html.reading .src,html.reading .pix-readout,html.reading .kicker,html.reading .c
 .fig img{display:block;max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff;}
 .fig figcaption{margin-top:.5em;font-size:.46em;color:var(--muted);text-align:center;line-height:1.35;}
 .code{font-family:var(--mono);font-size:.46em;line-height:1.5;background:var(--navy);color:#e7ecf3;border-radius:12px;padding:.8em 1em;margin:0;white-space:pre;overflow:hidden;}
-.code .c{color:#8b97a8;} .code .k{color:#f0a9c7;}
+.code .c{color:#8b97a8;} .code .k{color:#a5dbb1;}
 .card.bad{border-top-color:var(--coral);background:var(--coral-soft);}
 .card.good{border-top-color:var(--teal);background:var(--teal-soft);}
 .card ul{margin:.25em 0 0 1em;} .card li{margin:.18em 0;}
@@ -541,6 +541,14 @@ html.reading .src,html.reading .pix-readout,html.reading .kicker,html.reading .c
 html.reading .fig figcaption{font-size:13px;} html.reading .code{font-size:12px;white-space:pre-wrap;}
 html.reading .gbar span{font-size:11px;}
 
+/* ===== Seminar additions ===== */
+.card.good{border-top-color:var(--gold);background:var(--gold-soft);}
+.title-slide .who{max-width:none;}
+.title-slide .teacher{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 .7em;font-size:.5em;line-height:1.7;}
+.reveal .title-slide .teacher b{font-family:var(--display);font-size:1.1em;}
+.title-slide .teacher a{color:var(--muted);text-decoration:none;}
+html.reading .title-slide .teacher{font-size:15px;}
+
 </style>
 </head>
 <body>
@@ -553,14 +561,13 @@ html.reading .gbar span{font-size:11px;}
       <h1>Data Science<br><em>Seminar</em></h1>
       <p class="sub">Seminar in Data Science and Analytics</p>
       <div class="who">
-        <p class="name">Dr. Wasu Kudisthalert</p>
-        <p class="contact" style="margin:-.35em 0 .7em"><span><a href="mailto:wasu.ku@kmitl.ac.th">wasu.ku@kmitl.ac.th</a></span><span>School of Science, KMITL</span></p>
-        <p class="name">Asst. Prof. Dr. Kanogkan Leerojanaprapa</p>
-        <p class="contact" style="margin:-.35em 0 .7em"><span><a href="mailto:kanogkan.le@kmitl.ac.th">kanogkan.le@kmitl.ac.th</a></span><span>School of Science, KMITL</span></p>
+        <p class="teacher"><b>Dr. Wasu Kudisthalert</b><a href="mailto:wasu.ku@kmitl.ac.th">wasu.ku@kmitl.ac.th</a></p>
+        <p class="teacher"><b>Asst. Prof. Dr. Kanogkan Leerojanaprapa</b><a href="mailto:kanogkan.le@kmitl.ac.th">kanogkan.le@kmitl.ac.th</a></p>
+        <p class="contact"><span>School of Science, KMITL</span></p>
       </div>
     </div>
     <figure class="art">
-      <svg class="chap-art" viewBox="0 0 720 640" aria-hidden="true"><rect width="720" height="640" fill="#ffffff"/><rect x="40" y="24" width="640" height="92" rx="18" fill="#fbe9f1" stroke="#a31d5d" stroke-width="3"/><circle cx="100" cy="70" r="26" fill="#a31d5d" stroke="#a31d5d" stroke-width="3"/><text x="100" y="80" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">1</text><text x="150" y="81" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Choose</text><rect x="40" y="144" width="640" height="92" rx="18" fill="#fbe9f1" stroke="#a31d5d" stroke-width="3"/><circle cx="100" cy="190" r="26" fill="#a31d5d" stroke="#a31d5d" stroke-width="3"/><text x="100" y="200" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">2</text><text x="150" y="201" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Read</text><rect x="40" y="264" width="640" height="92" rx="18" fill="#fbe9f1" stroke="#a31d5d" stroke-width="3"/><circle cx="100" cy="310" r="26" fill="#a31d5d" stroke="#a31d5d" stroke-width="3"/><text x="100" y="320" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">3</text><text x="150" y="321" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Review</text><rect x="40" y="384" width="640" height="92" rx="18" fill="#fbe9f1" stroke="#a31d5d" stroke-width="3"/><circle cx="100" cy="430" r="26" fill="#a31d5d" stroke="#a31d5d" stroke-width="3"/><text x="100" y="440" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">4</text><text x="150" y="441" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Present</text><rect x="40" y="504" width="640" height="92" rx="18" fill="#fbe9f1" stroke="#a31d5d" stroke-width="3"/><circle cx="100" cy="550" r="26" fill="#a31d5d" stroke="#a31d5d" stroke-width="3"/><text x="100" y="560" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">5</text><text x="150" y="561" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Discuss</text></svg>
+      <svg class="chap-art" viewBox="0 0 720 640" aria-hidden="true"><rect width="720" height="640" fill="#ffffff"/><rect x="40" y="24" width="640" height="92" rx="18" fill="#e8f4ea" stroke="#24743a" stroke-width="3"/><circle cx="100" cy="70" r="26" fill="#24743a" stroke="#24743a" stroke-width="3"/><text x="100" y="80" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">1</text><text x="150" y="81" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Choose</text><rect x="40" y="144" width="640" height="92" rx="18" fill="#e8f4ea" stroke="#24743a" stroke-width="3"/><circle cx="100" cy="190" r="26" fill="#24743a" stroke="#24743a" stroke-width="3"/><text x="100" y="200" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">2</text><text x="150" y="201" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Read</text><rect x="40" y="264" width="640" height="92" rx="18" fill="#e8f4ea" stroke="#24743a" stroke-width="3"/><circle cx="100" cy="310" r="26" fill="#24743a" stroke="#24743a" stroke-width="3"/><text x="100" y="320" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">3</text><text x="150" y="321" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Review</text><rect x="40" y="384" width="640" height="92" rx="18" fill="#e8f4ea" stroke="#24743a" stroke-width="3"/><circle cx="100" cy="430" r="26" fill="#24743a" stroke="#24743a" stroke-width="3"/><text x="100" y="440" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">4</text><text x="150" y="441" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Present</text><rect x="40" y="504" width="640" height="92" rx="18" fill="#e8f4ea" stroke="#24743a" stroke-width="3"/><circle cx="100" cy="550" r="26" fill="#24743a" stroke="#24743a" stroke-width="3"/><text x="100" y="560" text-anchor="middle" font-size="28" font-weight="700" fill="#ffffff" font-family="Space Grotesk">5</text><text x="150" y="561" font-size="32" font-weight="700" fill="#0f1b2d" font-family="Space Grotesk">Discuss</text></svg>
       <figcaption>One paper, five steps</figcaption>
     </figure>
   </div>
@@ -759,9 +766,9 @@ html.reading .gbar span{font-size:11px;}
   <h2 class="claim">Twelve minutes, about 10–12 slides</h2>
   <div class="gbar">
     <div style="flex:1;background:#566579"><b>1</b><span>Paper</span></div>
-    <div style="flex:2;background:#a31d5d"><b>2</b><span>Problem</span></div>
+    <div style="flex:2;background:#24743a"><b>2</b><span>Problem</span></div>
     <div style="flex:4;background:#0f1b2d"><b>4</b><span>Method</span></div>
-    <div style="flex:2;background:#3f7d20"><b>2</b><span>Results</span></div>
+    <div style="flex:2;background:#2c6e8f"><b>2</b><span>Results</span></div>
     <div style="flex:2;background:#c2570c"><b>2</b><span>Review</span></div>
     <div style="flex:1;background:#77740f"><b>1</b><span>End</span></div>
   </div>
